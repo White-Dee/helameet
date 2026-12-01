@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[3493,["869","static/chunks/869-d78788cc8f07da60.js","177","static/chunks/app/layout-ae5aba24d968d3a7.js"],"IdentityProvider"]
+3:I[7121,[],""]
+4:I[4581,[],""]
+5:I[7145,["111","static/chunks/111-8471df6eca882708.js","869","static/chunks/869-d78788cc8f07da60.js","345","static/chunks/app/not-found-0f63952f290dd895.js"],"default"]
+6:I[1304,[],"ClientPageRoot"]
+7:I[6188,["111","static/chunks/111-8471df6eca882708.js","616","static/chunks/616-521c8fc120f9e299.js","869","static/chunks/869-d78788cc8f07da60.js","800","static/chunks/800-fde2a307b2d0a13e.js","576","static/chunks/app/room/page-1c9104ca10425050.js"],"default"]
+a:I[484,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:I[484,[],"ViewportBoundary"]
+10:I[484,[],"MetadataBoundary"]
+12:I[7123,[],"default",1]
+:HL["/helameet/_next/static/css/ae7fd6683b94e553.css","style"]
+0:{"P":null,"c":["","room",""],"q":"","i":false,"f":[[["",{"children":["room",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/helameet/_next/static/css/ae7fd6683b94e553.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","children":["$","body",null,{"className":"min-h-screen bg-[#090D14] text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-200","children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[["$","$L6",null,{"Component":"$7","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@8","$@9"]}}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],{},null,false,null]},null,false,"$@d"]},null,false,null],["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","div",null,{"hidden":true,"children":["$","$L10",null,{"children":["$","$b",null,{"name":"Next.Metadata","children":"$L11"}]}]}],null]}],false]],"m":"$undefined","G":["$12",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"xEboj2Gk8hMySwy2XKLKV"}
+13:[]
+d:"$W13"
+8:{}
+9:"$0:f:0:1:1:children:1:children:0:props:children:0:props:serverProvidedParams:params"
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:null
+11:[["$","title","0",{"children":"HelaMeet — Real-Time Video Rooms & Live Collaboration"}],["$","meta","1",{"name":"description","content":"Instant browser-based video conferencing with collaborative whiteboards, shared meeting notes, live polls, Q&A, and zero-friction guest access."}]]

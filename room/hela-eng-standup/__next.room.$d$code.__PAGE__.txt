@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[7800,["111","static/chunks/111-8471df6eca882708.js","616","static/chunks/616-521c8fc120f9e299.js","869","static/chunks/869-d78788cc8f07da60.js","800","static/chunks/800-fde2a307b2d0a13e.js","322","static/chunks/app/room/%5Bcode%5D/page-cb01f646b499e164.js"],"MeetingRoomExperience"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"roomCode":"hela-eng-standup"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xEboj2Gk8hMySwy2XKLKV"}
+5:null

@@ -1,0 +1,2 @@
+:HL["/helameet/_next/static/css/ae7fd6683b94e553.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"room","param":null,"prefetchHints":0,"slots":{"children":{"name":"code","param":{"type":"d","key":"hela-design-sync","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"xEboj2Gk8hMySwy2XKLKV"}
